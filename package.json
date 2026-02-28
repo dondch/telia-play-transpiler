@@ -1,0 +1,13 @@
+{
+  "name": "telia-local-transpiler",
+  "version": "1.0.0",
+  "description": "Transpile locally downloaded Telia Play files for webOS 6",
+  "main": "transpile-local.js",
+  "scripts": {
+    "transpile": "node transpile-local.js"
+  },
+  "dependencies": {
+    "@babel/core": "^7.24.0",
+    "@babel/preset-env": "^7.24.0"
+  }
+}
