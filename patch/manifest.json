@@ -1,0 +1,6 @@
+{
+  "patchVersion": 1,
+  "url": "https://raw.githubusercontent.com/dondch/telia-play-transpiler/main/patch/patch-1.js",
+  "minAppVersion": "1.0.87",
+  "notes": "Baseline compatibility polyfills for LG webOS engines."
+}
