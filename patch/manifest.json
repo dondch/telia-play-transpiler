@@ -1,6 +1,6 @@
 {
-  "patchVersion": 1,
-  "url": "https://raw.githubusercontent.com/dondch/telia-play-transpiler/main/patch/patch-1.js",
+  "patchVersion": 2,
+  "url": "https://raw.githubusercontent.com/dondch/telia-play-transpiler/main/patch/patch-2.js",
   "minAppVersion": "1.0.87",
-  "notes": "Baseline compatibility polyfills for LG webOS engines."
+  "notes": "Adds Element/Document.getAnimations (Chrome 84) for webOS 6."
 }
